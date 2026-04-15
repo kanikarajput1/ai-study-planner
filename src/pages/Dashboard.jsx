@@ -23,17 +23,17 @@ export default function Dashboard({ onNavigate }) {
     <div>
       <div className="page-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <div>
-          <div className="page-title">{greeting()}, Scholar! </div>
-          <div className="page-desc">Here's your study overview for today</div>
+          <div className="page-title">{greeting()}! </div>
+          <div className="page-desc"></div>
         </div>
         <span className="badge">{formatDate()}</span>
       </div>
 
       <div className="g4" style={{ marginBottom: 18 }}>
-        <StatChip icon="📚" color="g" value={tasks.length}        label="Total Tasks"  />
-        <StatChip icon="✅" color="t" value={totalDone}           label="Completed"    />
-        <StatChip icon="⏳" color="e" value={totalPend}           label="Pending"      />
-        <StatChip icon="⏰" color="l" value={totalHrs.toFixed(1)} label="Study Hours"  />
+        <StatChip icon="" color="g" value={tasks.length}        label="Total Tasks"  />
+        <StatChip icon="" color="t" value={totalDone}           label="Completed"    />
+        <StatChip icon="" color="e" value={totalPend}           label="Pending"      />
+        <StatChip icon="" color="l" value={totalHrs.toFixed(1)} label="Study Hours"  />
       </div>
 
 
@@ -42,7 +42,7 @@ export default function Dashboard({ onNavigate }) {
 
         <div className="card">
           <div className="ctitle">Today's Focus</div>
-          <div className="csub">Pending tasks</div>
+          <div className="csub"></div>
           <div style={{ marginTop: 12 }}>
             {pendingFew.length === 0 ? (
               <div className="empty">
@@ -85,7 +85,7 @@ export default function Dashboard({ onNavigate }) {
 
         <div className="card">
           <div className="ctitle">Weekly Study Hours</div>
-          <div className="csub">Estimated distribution this week</div>
+          <div className="csub"></div>
           <div className="barchart" style={{ marginTop: 14 }}>
             {weekData.map(d => (
               <div key={d.day} className="barcol">
@@ -115,7 +115,7 @@ export default function Dashboard({ onNavigate }) {
 
       <div className="card mt-20">
         <div className="ctitle">Progress by Category</div>
-        <div className="csub">Task completion overview</div>
+        <div className="csub"></div>
         <div style={{ marginTop: 16 }}>
           {CATS.map(c => {
             const ct  = tasks.filter(t => t.cat === c.n);

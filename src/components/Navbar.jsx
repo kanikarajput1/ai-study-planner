@@ -2,15 +2,15 @@ import { useApp } from '../context/AppContext';
 
 const NAV_ITEMS = [
   { section: 'Main' },
-  { id: 'dashboard',   icon: '🏠', label: 'Dashboard' },
-  { id: 'planner',     icon: '🧠', label: 'AI Planner' },
-  { id: 'tasks',       icon: '✅', label: 'Task Manager' },
+  { id: 'dashboard',   icon: '', label: 'Dashboard' },
+  { id: 'planner',     icon: '', label: 'AI Planner' },
+  { id: 'tasks',       icon: '', label: 'Task Manager' },
   { section: 'Tools' },
-  { id: 'calendar',    icon: '📅', label: 'Calendar' },
-  { id: 'timer',       icon: '⏱️', label: 'Pomodoro Timer' },
-  { id: 'progress',    icon: '📊', label: 'Progress' },
+  { id: 'calendar',    icon: '', label: 'Calendar' },
+  { id: 'timer',       icon: '', label: 'Pomodoro Timer' },
+  { id: 'progress',    icon: '', label: 'Progress' },
   { section: 'AI' },
-  { id: 'recommend',   icon: '🎯', label: 'Recommendations' },
+  { id: 'recommend',   icon: '', label: 'Recommendations' },
 ];
 
 export default function Navbar({ currentPage, onNavigate }) {
@@ -18,16 +18,13 @@ export default function Navbar({ currentPage, onNavigate }) {
 
   return (
     <aside style={styles.sidebar}>
-      {/* Logo */}
       <div style={styles.logoWrap}>
-        <div style={styles.logoIcon}>🌿</div>
         <div>
           <div style={styles.logoName}>AI Study Planner</div>
           <div style={styles.logoTag}>Kanika · Manasvi · Siena</div>
         </div>
       </div>
 
-      {/* Navigation */}
       <nav style={styles.nav}>
         {NAV_ITEMS.map((item, i) =>
           item.section ? (

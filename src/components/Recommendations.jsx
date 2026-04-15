@@ -55,7 +55,7 @@ Be encouraging, specific, and direct. No filler.`;
     <div>
       <div className="page-header">
         <div className="page-title">AI Smart Recommendations</div>
-        <div className="page-desc">Personalised study insights powered by Gemini AI</div>
+        <div className="page-desc"></div>
       </div>
 
       <div className="g2">

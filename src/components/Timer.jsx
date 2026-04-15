@@ -24,7 +24,7 @@ export default function Timer() {
     <div>
       <div className="page-header">
         <div className="page-title">⏱ Pomodoro Timer</div>
-        <div className="page-desc">25 min focus + 5 min break — build deep, sustainable study habits</div>
+        <div className="page-desc"></div>
       </div>
 
       <div style={{ maxWidth: 480, margin: '0 auto' }}>
@@ -97,7 +97,6 @@ export default function Timer() {
           </button>
         </div>
 
-        {/* ── Tips card ── */}
         <div className="card mt-16">
           <div className="ctitle">Pomodoro Tips</div>
           <ul style={{ marginTop: 10, paddingLeft: 16, fontSize: 12, color: 'var(--textmuted)', lineHeight: 2 }}>

@@ -24,7 +24,7 @@ export default function TaskManager() {
     <div>
       <div className="page-header">
         <div className="page-title">Task Manager</div>
-        <div className="page-desc">Organize, track, and complete your study tasks</div>
+        <div className="page-desc"></div>
       </div>
 
       <div className="g2">

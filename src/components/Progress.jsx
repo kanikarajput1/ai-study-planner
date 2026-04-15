@@ -3,9 +3,9 @@ import { useApp } from '../context/AppContext';
 import { completionPct, mockWeekHours } from '../utils/helpers';
 
 const CATS = [
-  { n: 'study',    e: '📚' },
-  { n: 'revision', e: '🔄' },
-  { n: 'break',    e: '☕' },
+  { n: 'study',    e: '' },
+  { n: 'revision', e: '' },
+  { n: 'break',    e: '' },
 ];
 
 export default function Progress() {
@@ -32,14 +32,14 @@ export default function Progress() {
     <div>
       <div className="page-header">
         <div className="page-title"> Progress Tracker</div>
-        <div className="page-desc">Monitor your study performance and growth</div>
+        <div className="page-desc"></div>
       </div>
 
       <div className="g4" style={{ marginBottom: 18 }}>
-        <StatChip icon="✅" color="g" value={totalDone}           label="Tasks Done"  />
-        <StatChip icon="⏳" color="t" value={totalPend}           label="Pending"     />
-        <StatChip icon="⏰" color="e" value={totalHours.toFixed(1)} label="Hrs Logged" />
-        <StatChip icon="🔥" color="l" value={timerStats.s}        label="Pomodoros"  />
+        <StatChip icon="" color="g" value={totalDone}           label="Tasks Done"  />
+        <StatChip icon="" color="t" value={totalPend}           label="Pending"     />
+        <StatChip icon="" color="e" value={totalHours.toFixed(1)} label="Hrs Logged" />
+        <StatChip icon="" color="l" value={timerStats.s}        label="Pomodoros"  />
       </div>
 
       <div className="g2">
@@ -82,7 +82,7 @@ export default function Progress() {
 
         <div className="card">
           <div className="ctitle">Weekly Activity</div>
-          <div className="csub">Estimated study hours per day</div>
+          <div className="csub"></div>
           <div className="barchart" style={{ height: 100, marginTop: 14 }}>
             {weekData.map(d => (
               <div key={d.day} className="barcol">
@@ -118,7 +118,6 @@ export default function Progress() {
           </div>
         </div>
 
-        {/* Recent sessions */}
         {studyLogs.length > 0 ? (
           <div style={{ marginTop: 13 }}>
             <div className="ctitle" style={{ marginBottom: 8 }}>Recent Sessions</div>

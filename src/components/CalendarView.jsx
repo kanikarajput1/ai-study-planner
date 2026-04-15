@@ -68,7 +68,7 @@ export default function CalendarView() {
 
       <div className="page-header">
         <div className="page-title">Calendar</div>
-        <div className="page-desc">Track your study schedule and exam deadlines</div>
+        <div className="page-desc"></div>
       </div>
 
       <div className="g2">
@@ -139,7 +139,7 @@ export default function CalendarView() {
 
           <div className="ctitle" style={{ marginBottom: 9 }}>Upcoming Events</div>
           {upcoming.length === 0 ? (
-            <div style={{ fontSize: 12, color: 'var(--textsub)' }}>No upcoming events. Add one!</div>
+            <div style={{ fontSize: 12, color: 'var(--textsub)' }}></div>
           ) : (
             upcoming.map(ev => (
               <div key={ev.id} style={{

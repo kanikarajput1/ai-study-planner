@@ -16,7 +16,7 @@ export default function Planner() {
   const [planText,    setPlanText]    = useState('');
   const [planDays,    setPlanDays]    = useState([]);
   const [loading,     setLoading]     = useState(false);
-  const [status,      setStatus]      = useState('Fill in the form and generate');
+  const [status,      setStatus]      = useState('');
   const [error,       setError]       = useState('');
 
   function handleSaveKey() {
@@ -74,7 +74,7 @@ Make it realistic, specific, and motivating. Show clear structure.`;
     <div>
       <div className="page-header">
         <div className="page-title">AI Study Plan Generator</div>
-        <div className="page-desc">Create a personalized study plan with AI</div>
+        <div className="page-desc"></div>
       </div>
 
       <div className="g2">
@@ -141,7 +141,7 @@ Make it realistic, specific, and motivating. Show clear structure.`;
           </div>
 
           <div className="aio">
-            {planText || `Your personalized AI study plan will appear here...\n\nConfigure your subjects, topics, and exam date on the left, then click Generate.\n\nTip: Be specific with your topics for best results!`}
+            {planText || `\n\n\n\n`}
           </div>
 
           {error && (
@@ -155,7 +155,7 @@ Make it realistic, specific, and motivating. Show clear structure.`;
 
       {planDays.length > 0 && (
         <div className="card mt-20">
-          <div className="ctitle">📋 Structured Plan View</div>
+          <div className="ctitle">Structured Plan View</div>
           <div style={{ marginTop: 13 }}>
             {planDays.map((day, i) => (
               <div key={i} className="pdc">
